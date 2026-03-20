@@ -1,4 +1,4 @@
-## 🚀 Features
+##  Features
 - Touchless water dispensing  
 - Ultrasonic sensor-based detection  
 - Automatic servo control  
